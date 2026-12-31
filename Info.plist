@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>ffmpeg</string>
+	<key>CFBundleName</key>
+	<string>ffmpeg</string>
+	<key>CFBundleShortVersionString</key>
+	<string>21.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>21.0.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2013 by Maxim Bublis &lt;b@codemonkey.ru&gt;</string>
+</dict>
+</plist>
