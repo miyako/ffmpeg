@@ -7,9 +7,9 @@
 	<key>CFBundleName</key>
 	<string>ffmpeg</string>
 	<key>CFBundleShortVersionString</key>
-	<string>21.0.0</string>
+	<string>21.0.1</string>
 	<key>CFBundleVersion</key>
-	<string>21.0.0</string>
+	<string>21.0.1</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>© 2013 by Maxim Bublis &lt;b@codemonkey.ru&gt;</string>
 </dict>
